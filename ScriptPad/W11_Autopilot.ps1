@@ -17,7 +17,7 @@ Import-Module OSD -Force
 #=======================================================================
 $Params = @{
     OSVersion = "Windows 11"
-    OSBuild = "24H2"
+    OSBuild = "25H2"
     OSEdition = "Pro"
     OSLanguage = "en-GB"
     OSLicense = "Retail"
@@ -159,4 +159,5 @@ $OOBECMD | Out-File -FilePath 'C:\Windows\System32\Autopilot.cmd' -Encoding asci
 Write-Host  -ForegroundColor Green "Restarting in 60 seconds!  Press Shift+F10 on the first screen, in the command window type 'autopilot.cmd' to enroll device and finish installation"
 Start-Sleep -Seconds 60
 wpeutil reboot
+
 
