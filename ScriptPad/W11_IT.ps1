@@ -18,7 +18,7 @@ Import-Module OSD -Force
 $Params = @{
     OSVersion = "Windows 11"
     OSBuild = "26H2"
-    OSEdition = "Pro"
+    OSEdition = "Enterprise"
     OSLanguage = "en-GB"
     OSLicense = "Retail"
     ZTI = $true
